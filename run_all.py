@@ -6,8 +6,8 @@ from experiment import config as C
 
 
 def sanity(df):
-    assert len(df) == 66 or args.allow_new_n, f"expected 66 respondents, got {len(df)} (use --allow-new-n after new data)"
-    assert df.victim.sum() == 38 or args.allow_new_n, f"expected 38 victims, got {df.victim.sum()}"
+    assert len(df) == 157 or args.allow_new_n, f"expected 157 respondents, got {len(df)} (use --allow-new-n after new data)"
+    assert df.victim.sum() == 71 or args.allow_new_n, f"expected 71 victims, got {df.victim.sum()}"
     assert df.loc[df.victim == 0, ["attack_type", "loss_band", "ever_reported"]].isna().all().all(), \
         "non-victims must not have incident answers"
     from experiment.prepare import check_no_identifiers
@@ -18,7 +18,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--gpu", action="store_true", help="train CatBoost on GPU (Kaggle T4 x2)")
     ap.add_argument("--fast", action="store_true", help="fewer resamples/permutations, for testing only")
-    ap.add_argument("--allow-new-n", action="store_true", help="skip the n = 66 check once new responses are added")
+    ap.add_argument("--allow-new-n", action="store_true", help="skip the n = 157 check once new responses are added")
     ap.add_argument("--only", nargs="*", choices=["descriptives", "ahp", "models", "projections", "cedb"])
     args = ap.parse_args()
     if args.gpu:
@@ -57,7 +57,7 @@ if __name__ == "__main__":
                 f"(steps re-run individually with --only are merged in) "
                 f"(seed {C.SEED}, CatBoost on {'GPU' if C.USE_GPU else 'CPU'}, {C.N_BOOT} bootstraps, {C.CV_SPLITS}-fold x {C.CV_REPEATS} repeated CV). "
                 f"Every number below comes from `results/tables/`; figures are in `results/figures/`.\n",
-                "**Data:** Study 1 uses the original 66 survey responses (38 victims). Study 2 uses the University of Maryland "
+                "**Data:** Study 1 uses the 157 genuine survey responses (71 victims) collected July to November 2026. Study 2 uses the University of Maryland "
                 "Cyber Events Database (real, publicly reported events; raw file not redistributed). No synthetic respondents are reported. "
                 "Synthetic rows (SMOTEN) are generated only inside model training folds (Objective 4a) and never "
                 "appear in any count, table, AHP-TOPSIS score or test fold.\n"]

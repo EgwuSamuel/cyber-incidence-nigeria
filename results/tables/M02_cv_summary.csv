@@ -1,19 +1,19 @@
 task,model,augmentation,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,macro_f1_mean,macro_f1_std,log_loss_mean,log_loss_std
-A,Baseline: most frequent,none,0.576,0.022,0.5,0.0,0.365,0.009,0.683,0.007
-A,Baseline: stratified,none,0.512,0.107,0.496,0.11,0.49,0.112,2.252,0.491
-A,CatBoost,SMOTEN,0.623,0.107,0.609,0.106,0.604,0.111,1.125,0.32
-A,CatBoost,none,0.617,0.101,0.608,0.1,0.603,0.102,1.087,0.299
-A,Random Forest,SMOTEN,0.565,0.108,0.552,0.107,0.546,0.112,0.718,0.083
-A,Random Forest,none,0.564,0.101,0.553,0.1,0.546,0.104,0.708,0.07
-B1,Baseline: most frequent,none,0.406,0.015,0.25,0.0,0.144,0.004,1.323,0.016
-B1,Baseline: stratified,none,0.271,0.106,0.244,0.109,0.232,0.105,3.865,0.56
-B1,CatBoost,SMOTEN,0.342,0.108,0.285,0.102,0.254,0.1,1.838,0.302
-B1,CatBoost,none,0.349,0.102,0.297,0.104,0.273,0.101,1.743,0.284
-B1,Random Forest,SMOTEN,0.284,0.098,0.239,0.095,0.215,0.09,1.65,0.208
-B1,Random Forest,none,0.292,0.116,0.251,0.113,0.228,0.106,1.514,0.149
-B2,Baseline: most frequent,none,0.406,0.015,0.25,0.0,0.144,0.004,1.323,0.016
-B2,Baseline: stratified,none,0.271,0.106,0.244,0.109,0.232,0.105,3.865,0.56
-B2,CatBoost,SMOTEN,0.404,0.112,0.394,0.108,0.37,0.101,1.47,0.245
-B2,CatBoost,none,0.39,0.102,0.392,0.094,0.367,0.092,1.418,0.216
-B2,Random Forest,SMOTEN,0.468,0.114,0.462,0.107,0.422,0.103,1.2,0.106
-B2,Random Forest,none,0.46,0.096,0.471,0.076,0.425,0.077,1.19,0.087
+A,Baseline: most frequent,none,0.548,0.008,0.5,0.0,0.354,0.003,0.689,0.002
+A,Baseline: stratified,none,0.51,0.066,0.503,0.068,0.5,0.069,2.262,0.305
+A,CatBoost,SMOTEN,0.587,0.07,0.585,0.071,0.582,0.071,1.026,0.175
+A,CatBoost,none,0.585,0.061,0.582,0.061,0.58,0.06,1.009,0.172
+A,Random Forest,SMOTEN,0.587,0.066,0.584,0.065,0.582,0.066,0.715,0.063
+A,Random Forest,none,0.594,0.059,0.59,0.059,0.588,0.059,0.704,0.058
+B1,Baseline: most frequent,none,0.391,0.0,0.25,0.0,0.141,0.0,1.31,0.012
+B1,Baseline: stratified,none,0.279,0.087,0.248,0.086,0.239,0.084,3.824,0.458
+B1,CatBoost,SMOTEN,0.322,0.074,0.302,0.083,0.298,0.089,1.713,0.182
+B1,CatBoost,none,0.342,0.074,0.334,0.078,0.323,0.082,1.585,0.168
+B1,Random Forest,SMOTEN,0.313,0.081,0.281,0.089,0.272,0.088,1.535,0.132
+B1,Random Forest,none,0.33,0.084,0.316,0.094,0.305,0.094,1.44,0.105
+B2,Baseline: most frequent,none,0.391,0.0,0.25,0.0,0.141,0.0,1.31,0.012
+B2,Baseline: stratified,none,0.279,0.087,0.248,0.086,0.239,0.084,3.824,0.458
+B2,CatBoost,SMOTEN,0.362,0.074,0.364,0.089,0.356,0.08,1.554,0.181
+B2,CatBoost,none,0.364,0.071,0.384,0.088,0.366,0.077,1.445,0.137
+B2,Random Forest,SMOTEN,0.372,0.087,0.381,0.112,0.361,0.099,1.311,0.105
+B2,Random Forest,none,0.38,0.079,0.417,0.083,0.378,0.078,1.265,0.079

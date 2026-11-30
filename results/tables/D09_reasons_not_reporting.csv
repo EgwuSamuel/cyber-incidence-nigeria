@@ -1,16 +1,19 @@
 reason,n,pct
-Lack of awareness of reporting channels,8,36.4
-Incident was not serious enough,4,18.2
-Other (please specify),3,13.6
-Reporting was not mandatory,2,9.1
-Belief that no action would be taken,2,9.1
-Lack of evidence or information about the incident,2,9.1
-Fear of legal or regulatory consequences,1,4.5
-Lack of trust in reporting authorities,1,4.5
-Incident was resolved internally,1,4.5
-Concern about privacy/confidentiality,1,4.5
-Fear of financial loss,1,4.5
-Lack of knowledge about cyber incidents,1,4.5
-Did not know how to report the incident,1,4.5
-Cost associated with reporting or investigation,1,4.5
-Lack of management support,1,4.5
+Lack of awareness of reporting channels,18,37.5
+Incident was not serious enough,12,25.0
+Other (please specify),4,8.3
+Did not know how to report the incident,4,8.3
+Reporting was not mandatory,3,6.2
+Belief that no action would be taken,3,6.2
+Lack of knowledge about cyber incidents,3,6.2
+Cost associated with reporting or investigation,3,6.2
+Fear of legal or regulatory consequences,2,4.2
+Lack of trust in reporting authorities,2,4.2
+Incident was resolved internally,2,4.2
+Fear of financial loss,2,4.2
+Lack of evidence or information about the incident,2,4.2
+Concern about privacy/confidentiality,1,2.1
+Lack of management support,1,2.1
+Lack of cybersecurity personnel,1,2.1
+Fear of reputational damage,1,2.1
+Reporting process was unclear or complicated,1,2.1

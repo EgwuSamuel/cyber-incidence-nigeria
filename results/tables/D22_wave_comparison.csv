@@ -1,0 +1,8 @@
+variable,n_wave1,n_wave2,p_perm,cramers_v,p_holm
+victim,66,91,0.0109,0.2114,0.0654
+gender,66,91,0.4529,0.0647,0.9057
+sector_group,66,91,0.562,0.0894,0.9057
+zone_group,66,91,0.0518,0.1624,0.259
+occupation_group,66,91,0.0001,0.6042,0.0007
+ever_reported,38,33,0.0756,0.2227,0.3024
+attack_group,37,32,0.1402,0.2823,0.4206

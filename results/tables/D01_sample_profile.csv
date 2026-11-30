@@ -1,39 +1,43 @@
 variable,category,n,pct
-gender,Male,47,71.2
-gender,Female,19,28.8
-zone,South West,47,71.2
-zone,North Central,7,10.6
-zone,North East,4,6.1
-zone,South East,3,4.5
-zone,South South,3,4.5
-zone,North West,2,3.0
-occupation,Civil Servant,16,24.2
-occupation,Teacher/Lecturer,14,21.2
-occupation,IT Professional,9,13.6
-occupation,Student,9,13.6
-occupation,Other,6,9.1
-occupation,Self-Employed,4,6.1
-occupation,Business Owner,3,4.5
-occupation,Unemployed,2,3.0
-occupation,Engineer,1,1.5
-occupation,Retired,1,1.5
-occupation,Healthcare Worker,1,1.5
-organization,Educational Institution,23,34.8
-organization,Government/Public Sector,19,28.8
-organization,Private Company,8,12.1
-organization,Self-Employed/Own Business,6,9.1
-organization,Other,3,4.5
-organization,Financial Institution,2,3.0
-organization,Healthcare Organization,2,3.0
-organization,Manufacturing/Industrial Organization,1,1.5
-organization,Agricultural Organization,1,1.5
-organization,Non-Governmental Organization (NGO),1,1.5
-sector,Education,28,42.4
-sector,Information Technology,23,34.8
-sector,Healthcare,6,9.1
-sector,Agriculture,3,4.5
-sector,Hospitality and Tourism,2,3.0
-sector,Retail and Wholesale,1,1.5
-sector,Construction,1,1.5
-sector,Consulting,1,1.5
-sector,Media and Communications,1,1.5
+gender,Male,117,74.5
+gender,Female,40,25.5
+zone,South West,124,79.0
+zone,North Central,13,8.3
+zone,South South,8,5.1
+zone,North East,5,3.2
+zone,South East,4,2.5
+zone,North West,3,1.9
+occupation,Student,76,48.4
+occupation,Teacher/Lecturer,22,14.0
+occupation,Civil Servant,20,12.7
+occupation,IT Professional,11,7.0
+occupation,Other,9,5.7
+occupation,Self-Employed,7,4.5
+occupation,Business Owner,4,2.5
+occupation,Unemployed,3,1.9
+occupation,Engineer,2,1.3
+occupation,Retired,1,0.6
+occupation,Healthcare Worker,1,0.6
+occupation,Artisan/Skilled Worker,1,0.6
+organization,Educational Institution,53,33.8
+organization,Government/Public Sector,30,19.1
+organization,Self-Employed/Own Business,23,14.6
+organization,Other,22,14.0
+organization,Private Company,13,8.3
+organization,Financial Institution,6,3.8
+organization,Non-Governmental Organization (NGO),3,1.9
+organization,Manufacturing/Industrial Organization,2,1.3
+organization,Healthcare Organization,2,1.3
+organization,Agricultural Organization,1,0.6
+organization,Religious Organization,1,0.6
+organization,International Organization,1,0.6
+sector,Education,66,42.0
+sector,Information Technology,61,38.9
+sector,Healthcare,6,3.8
+sector,Agriculture,6,3.8
+sector,Banking and Finance,5,3.2
+sector,Retail and Wholesale,4,2.5
+sector,Media and Communications,3,1.9
+sector,Hospitality and Tourism,2,1.3
+sector,Construction,2,1.3
+sector,Consulting,2,1.3

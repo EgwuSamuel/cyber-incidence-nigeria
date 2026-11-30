@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW_CSV = ROOT / "data" / "raw" / "Worksheet.csv"
+RAW_CSV = ROOT / "data" / "raw" / "survey_original_157.csv"
 CLEAN_CSV = ROOT / "data" / "survey_deidentified.csv"
 AHP_CSV = ROOT / "data" / "ahp_judgements.csv"
 RESULTS = ROOT / "results"
@@ -15,7 +15,8 @@ N_PERM_CHI2 = 10000
 CV_SPLITS, CV_REPEATS = 3, 20
 N_PERM_MODEL = 100
 
-SURVEY_END = "2026-08-31"
+SURVEY_END = "2026-11-30"
+WAVE2_START = "2026-10"
 RECENT_YEARS = (2025, 2026)
 
 RATE_PER_YEAR = {"Rarely": 1, "Occasionally": 3, "Frequently": 12}

@@ -1,38 +1,70 @@
 respondent_id,attack_type,attack_group,sector_group,incident_year,loss_ordinal,n_platforms,sensitive,disrupted,not_reported,S_plus,S_minus,C_i
-R041,Account Hijacking,Account takeover,Information Technology,2026.0,3.0,5.0,1.0,1.0,0.0,0.0485,0.1049,0.6839
-R022,Account Hijacking,Account takeover,Education,2025.0,1.0,2.0,1.0,1.0,1.0,0.0713,0.099,0.5813
-R025,Phishing,Phishing / social engineering,Information Technology,2026.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R021,Malware Infection,Malware / ransomware / DDoS,Information Technology,2026.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R003,Social Engineering Attack,Phishing / social engineering,Other sectors,2022.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R044,Social Media Account Compromise,Account takeover,Information Technology,2023.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R046,Social Media Account Compromise,Account takeover,Education,2026.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R042,Account Hijacking,Account takeover,Other sectors,2025.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R033,Phishing,Phishing / social engineering,Other sectors,2024.0,1.0,1.0,1.0,1.0,1.0,0.0748,0.0986,0.5688
-R034,Password/credential theft,Account takeover,Education,2022.0,2.0,1.0,1.0,1.0,0.0,0.0706,0.0915,0.5644
-R005,Unauthorized Access,Account takeover,Other sectors,2023.0,1.0,2.0,1.0,0.0,1.0,0.0796,0.0925,0.5373
-R019,Account Hijacking,Account takeover,Education,2026.0,1.0,1.0,1.0,0.0,1.0,0.0827,0.0921,0.5267
-R024,DDoS/DoS,Malware / ransomware / DDoS,Information Technology,2025.0,4.0,4.0,0.0,1.0,1.0,0.0818,0.0905,0.5253
-R050,Phishing,Phishing / social engineering,Education,2026.0,1.0,2.0,1.0,1.0,0.0,0.0833,0.0891,0.5168
-R016,Financial/online banking fraud,Financial fraud / scams,Education,2025.0,1.0,1.0,1.0,1.0,0.0,0.0863,0.0887,0.5069
-R007,Password/credential theft,Account takeover,Information Technology,2022.0,1.0,1.0,1.0,1.0,0.0,0.0863,0.0887,0.5069
-R010,Account Hijacking,Account takeover,Information Technology,2023.0,1.0,1.0,1.0,1.0,0.0,0.0863,0.0887,0.5069
-R040,Social Media Account Compromise,Account takeover,Education,2026.0,1.0,1.0,1.0,1.0,0.0,0.0863,0.0887,0.5069
-R038,Financial/online banking fraud,Financial fraud / scams,Education,2023.0,1.0,1.0,1.0,0.0,0.0,0.0933,0.0814,0.4659
-R017,DDoS/DoS,Malware / ransomware / DDoS,Education,2023.0,1.0,4.0,0.0,1.0,1.0,0.1055,0.0613,0.3676
-R049,Malware Infection,Malware / ransomware / DDoS,Education,2024.0,1.0,4.0,0.0,1.0,1.0,0.1055,0.0613,0.3676
-R015,Identity Theft,Financial fraud / scams,Other sectors,2023.0,1.0,1.0,0.0,1.0,1.0,0.1105,0.0558,0.3354
-R002,Phishing,Phishing / social engineering,Education,2024.0,1.0,1.0,0.0,1.0,1.0,0.1105,0.0558,0.3354
-R058,Identity Theft,Financial fraud / scams,Other sectors,2026.0,1.0,1.0,0.0,1.0,1.0,0.1105,0.0558,0.3354
-R052,Social Media Account Compromise,Account takeover,Education,2020.0,1.0,1.0,0.0,1.0,1.0,0.1105,0.0558,0.3354
-R009,Financial/online banking fraud,Financial fraud / scams,Other sectors,2026.0,2.0,3.0,0.0,1.0,0.0,0.1036,0.0451,0.3033
-R048,Account Hijacking,Account takeover,Other sectors,2025.0,1.0,2.0,0.0,0.0,1.0,0.1138,0.0439,0.2784
-R001,Phishing,Phishing / social engineering,Education,2026.0,1.0,1.0,0.0,0.0,1.0,0.116,0.0431,0.2708
-R012,Financial/online banking fraud,Financial fraud / scams,Information Technology,2026.0,1.0,1.0,0.0,0.0,1.0,0.116,0.0431,0.2708
-R029,Social Media Account Compromise,Account takeover,Information Technology,2022.0,1.0,1.0,0.0,0.0,1.0,0.116,0.0431,0.2708
-R063,Ransomware Attack,Malware / ransomware / DDoS,Education,2026.0,1.0,2.0,0.0,1.0,0.0,0.1165,0.0364,0.2381
-R065,Identity Theft,Financial fraud / scams,Education,2026.0,1.0,1.0,0.0,1.0,0.0,0.1186,0.0354,0.2298
-R037,Online Shopping Scam,Financial fraud / scams,Education,2023.0,1.0,1.0,0.0,1.0,0.0,0.1186,0.0354,0.2298
-R027,Malware Infection,Malware / ransomware / DDoS,Information Technology,2026.0,1.0,1.0,0.0,0.0,0.0,0.1238,0.0,0.0
-R054,Other (specified),Malware / ransomware / DDoS,Information Technology,2022.0,1.0,1.0,0.0,0.0,0.0,0.1238,0.0,0.0
-R057,Online Shopping Scam,Financial fraud / scams,Education,2022.0,1.0,1.0,0.0,0.0,0.0,0.1238,0.0,0.0
-R059,Social Media Account Compromise,Account takeover,Other sectors,2025.0,1.0,1.0,0.0,0.0,0.0,0.1238,0.0,0.0
+R041,Account Hijacking,Account takeover,Information Technology,2026.0,3.0,5.0,1.0,1.0,0.0,0.0294,0.0805,0.7322
+R133,Phishing,Phishing / social engineering,Education,2024.0,2.0,1.0,1.0,1.0,1.0,0.0422,0.0746,0.6385
+R130,Social Engineering Attack,Phishing / social engineering,Other sectors,2026.0,1.0,5.0,1.0,1.0,1.0,0.0507,0.0769,0.6029
+R034,Password/credential theft,Account takeover,Education,2022.0,2.0,1.0,1.0,1.0,0.0,0.0486,0.0706,0.5921
+R141,Identity Theft,Financial fraud / scams,Information Technology,2025.0,1.0,3.0,1.0,1.0,1.0,0.0522,0.0738,0.5854
+R022,Account Hijacking,Account takeover,Education,2025.0,1.0,2.0,1.0,1.0,1.0,0.0541,0.0729,0.574
+R132,Account Hijacking,Account takeover,Other sectors,2026.0,1.0,2.0,1.0,1.0,1.0,0.0541,0.0729,0.574
+R148,Mobile Device Compromise,Account takeover,Other sectors,2021.0,2.0,1.0,1.0,0.0,1.0,0.0525,0.0678,0.5638
+R117,Phishing,Phishing / social engineering,Information Technology,2025.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R003,Social Engineering Attack,Phishing / social engineering,Other sectors,2022.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R100,Unauthorized Access,Account takeover,Information Technology,2025.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R128,Email Account Compromise,Account takeover,Education,2025.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R151,Account Hijacking,Account takeover,Education,2026.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R044,Social Media Account Compromise,Account takeover,Information Technology,2023.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R110,Password/credential theft,Account takeover,Information Technology,2026.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R084,Phishing,Phishing / social engineering,Education,2025.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R021,Malware Infection,Malware / ransomware / DDoS,Information Technology,2026.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R025,Phishing,Phishing / social engineering,Information Technology,2026.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R046,Social Media Account Compromise,Account takeover,Education,2026.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R042,Account Hijacking,Account takeover,Other sectors,2025.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R033,Phishing,Phishing / social engineering,Other sectors,2024.0,1.0,1.0,1.0,1.0,1.0,0.0567,0.0727,0.5618
+R149,Phishing,Phishing / social engineering,Other sectors,2025.0,1.0,2.0,1.0,1.0,0.0,0.0593,0.0688,0.5374
+R050,Phishing,Phishing / social engineering,Education,2026.0,1.0,2.0,1.0,1.0,0.0,0.0593,0.0688,0.5374
+R077,Financial/online banking fraud,Financial fraud / scams,Information Technology,2026.0,1.0,2.0,1.0,1.0,0.0,0.0593,0.0688,0.5374
+R007,Password/credential theft,Account takeover,Information Technology,2022.0,1.0,1.0,1.0,1.0,0.0,0.0616,0.0685,0.5267
+R016,Financial/online banking fraud,Financial fraud / scams,Education,2025.0,1.0,1.0,1.0,1.0,0.0,0.0616,0.0685,0.5267
+R010,Account Hijacking,Account takeover,Information Technology,2023.0,1.0,1.0,1.0,1.0,0.0,0.0616,0.0685,0.5267
+R040,Social Media Account Compromise,Account takeover,Education,2026.0,1.0,1.0,1.0,1.0,0.0,0.0616,0.0685,0.5267
+R136,Identity Theft,Financial fraud / scams,Education,2026.0,1.0,1.0,1.0,1.0,0.0,0.0616,0.0685,0.5267
+R024,DDoS/DoS,Malware / ransomware / DDoS,Information Technology,2025.0,4.0,4.0,0.0,1.0,1.0,0.0614,0.0669,0.5215
+R005,Unauthorized Access,Account takeover,Other sectors,2023.0,1.0,2.0,1.0,0.0,1.0,0.0624,0.066,0.5138
+R019,Account Hijacking,Account takeover,Education,2026.0,1.0,1.0,1.0,0.0,1.0,0.0646,0.0657,0.5039
+R080,Unauthorized Access,Account takeover,Information Technology,2024.0,1.0,1.0,1.0,0.0,0.0,0.069,0.0611,0.4696
+R112,Phishing,Phishing / social engineering,Information Technology,2026.0,1.0,1.0,1.0,0.0,0.0,0.069,0.0611,0.4696
+R038,Financial/online banking fraud,Financial fraud / scams,Education,2023.0,1.0,1.0,1.0,0.0,0.0,0.069,0.0611,0.4696
+R123,Social Media Account Compromise,Account takeover,Education,2026.0,2.0,2.0,0.0,1.0,1.0,0.0723,0.0433,0.3744
+R017,DDoS/DoS,Malware / ransomware / DDoS,Education,2023.0,1.0,4.0,0.0,1.0,1.0,0.0796,0.0437,0.3544
+R049,Malware Infection,Malware / ransomware / DDoS,Education,2024.0,1.0,4.0,0.0,1.0,1.0,0.0796,0.0437,0.3544
+R009,Financial/online banking fraud,Financial fraud / scams,Other sectors,2026.0,2.0,3.0,0.0,1.0,0.0,0.0749,0.0376,0.3341
+R058,Identity Theft,Financial fraud / scams,Other sectors,2026.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R002,Phishing,Phishing / social engineering,Education,2024.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R153,Account Hijacking,Account takeover,Other sectors,2025.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R094,Account Hijacking,Account takeover,Education,2023.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R150,Online Shopping Scam,Financial fraud / scams,Education,2026.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R135,Impersonation,Phishing / social engineering,Other sectors,2017.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R052,Social Media Account Compromise,Account takeover,Education,2020.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R015,Identity Theft,Financial fraud / scams,Other sectors,2023.0,1.0,1.0,0.0,1.0,1.0,0.0833,0.0394,0.3208
+R083,Financial/online banking fraud,Financial fraud / scams,Information Technology,2026.0,1.0,2.0,0.0,1.0,0.0,0.0851,0.0317,0.2717
+R063,Ransomware Attack,Malware / ransomware / DDoS,Education,2026.0,1.0,2.0,0.0,1.0,0.0,0.0851,0.0317,0.2717
+R147,Ransomware Attack,Malware / ransomware / DDoS,Information Technology,2025.0,1.0,4.0,0.0,0.0,1.0,0.0855,0.0307,0.2643
+R037,Online Shopping Scam,Financial fraud / scams,Education,2023.0,1.0,1.0,0.0,1.0,0.0,0.0867,0.0311,0.2639
+R065,Identity Theft,Financial fraud / scams,Education,2026.0,1.0,1.0,0.0,1.0,0.0,0.0867,0.0311,0.2639
+R088,Social Engineering Attack,Phishing / social engineering,Information Technology,2025.0,1.0,3.0,0.0,0.0,1.0,0.0862,0.0272,0.2402
+R048,Account Hijacking,Account takeover,Other sectors,2025.0,1.0,2.0,0.0,0.0,1.0,0.0873,0.0249,0.2221
+R001,Phishing,Phishing / social engineering,Education,2026.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R086,Social Engineering Attack,Phishing / social engineering,Information Technology,2023.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R120,Other (specified),Financial fraud / scams,Education,2025.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R029,Social Media Account Compromise,Account takeover,Information Technology,2022.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R012,Financial/online banking fraud,Financial fraud / scams,Information Technology,2026.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R093,Financial/online banking fraud,Financial fraud / scams,Education,2020.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R089,Financial/online banking fraud,Financial fraud / scams,Information Technology,2020.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R137,Impersonation,Phishing / social engineering,Education,2026.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R069,Account Hijacking,Account takeover,Other sectors,2023.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R140,Identity Theft,Financial fraud / scams,Education,2024.0,1.0,1.0,0.0,0.0,1.0,0.0889,0.0241,0.2133
+R109,Account Hijacking,Account takeover,Education,2021.0,1.0,2.0,0.0,0.0,0.0,0.0906,0.0063,0.0653
+R059,Social Media Account Compromise,Account takeover,Other sectors,2025.0,1.0,1.0,0.0,0.0,0.0,0.0921,0.0,0.0
+R057,Online Shopping Scam,Financial fraud / scams,Education,2022.0,1.0,1.0,0.0,0.0,0.0,0.0921,0.0,0.0
+R054,Other (specified),Malware / ransomware / DDoS,Information Technology,2022.0,1.0,1.0,0.0,0.0,0.0,0.0921,0.0,0.0
+R027,Malware Infection,Malware / ransomware / DDoS,Information Technology,2026.0,1.0,1.0,0.0,0.0,0.0,0.0921,0.0,0.0

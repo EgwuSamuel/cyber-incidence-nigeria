@@ -1,6 +1,6 @@
 occupation_group,n,yes,pct,ci_low,ci_high
-Other,18,13,72.2,49.1,87.5
-Civil Servant,16,9,56.2,33.2,76.9
-Teacher/Lecturer,14,7,50.0,26.8,73.2
-IT Professional,9,4,44.4,18.9,73.3
-Student,9,5,55.6,26.7,81.1
+Student,76,24,31.6,22.2,42.7
+Other,28,17,60.7,42.4,76.4
+Teacher/Lecturer,22,12,54.5,34.7,73.1
+Civil Servant,20,12,60.0,38.7,78.1
+IT Professional,11,6,54.5,28.0,78.7

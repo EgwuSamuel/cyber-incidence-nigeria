@@ -49,6 +49,10 @@ TYPE_GROUP = {
     "Ransomware Attack": "Malware / ransomware / DDoS",
     "Distributed Denial-of-Service (DDoS) or Denial-of-Service (DoS) Attack": "Malware / ransomware / DDoS",
     "Lost or Stolen Device": "Other",
+    # options added to the form for the second wave (October 2026)
+    "Email Account Compromise": "Account takeover",
+    "Mobile Device Compromise": "Account takeover",
+    "Impersonation": "Phishing / social engineering",
 }
 SHORT_TYPE = {
     "Financial Fraud or Online Banking Fraud": "Financial/online banking fraud",
@@ -63,18 +67,27 @@ def group_from_text(text: str) -> str:
         return "Malware / ransomware / DDoS"
     if any(k in t for k in ["phish", "social engineering", "credential harvest"]):
         return "Phishing / social engineering"
-    if any(k in t for k in ["bank", "financial", "shopping", "scam", "identity"]):
+    if any(k in t for k in ["bank", "financial", "fraud", "shopping", "scam", "identity"]):
         return "Financial fraud / scams"
     if any(k in t for k in ["account", "hijack", "password", "unauthor", "hack", "taken down"]):
         return "Account takeover"
     return "Other"
 
 
+NOT_REPORTED = re.compile(r"(none|nil|non|nih|n/a|null|nothing|no one|no report|not reported|"
+                          r"(i )?did not report|(i )?didn't report|i didn't know of any channel)\b")
+
+
 def channel(raw: str, other: str) -> str:
-    t = f"{raw} {other}".strip().lower()
+    t = f"{raw} {other}".strip().lower().replace("’", "'")
+    r = raw.strip().lower().replace("’", "'")
     if not t:
         return np.nan
-    if re.fullmatch(r"(none|nil|non|nih|n/a|no one|not reported|did not report|i didn't report)\.?", raw.strip().lower()):
+    if "police" in r:
+        return "Police cybercrime unit"
+    if any(k in t for k in ["friend", "brother", "sister", "parent", "family"]):
+        return "Family or friends"
+    if NOT_REPORTED.match(r):
         return "Not reported"
     if "police" in t:
         return "Police cybercrime unit"
@@ -84,10 +97,8 @@ def channel(raw: str, other: str) -> str:
         return "ngCERT"
     if "bank" in t:
         return "Bank"
-    if any(k in t for k in ["facebook", "google", "mtn"]):
+    if any(k in t for k in ["facebook", "google", "mtn", "social media", "vendor"]):
         return "Platform / service provider"
-    if re.fullmatch(r"(none|nil|non|nih|n/a|no one|not reported|did not report|i didn't report)\.?", raw.strip().lower()):
-        return "Not reported"
     return "Other"
 
 
@@ -108,6 +119,10 @@ def organization_group(o):
 
 def main():
     raw = pd.read_csv(C.RAW_CSV, header=0, dtype=str, keep_default_na=False)
+    if raw.shape[1] == len(RAW) - 3:
+        # later export without the name, email and phone columns
+        for i in (1, 2, 3):
+            raw.insert(i, f"_blank{i}", "")
     raw.columns = [RAW[i] for i in range(raw.shape[1])]
     raw = raw.apply(lambda s: s.str.strip())
     df = pd.DataFrame(index=raw.index)

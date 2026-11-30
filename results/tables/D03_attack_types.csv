@@ -1,15 +1,18 @@
 attack_type,n,pct
-Account Hijacking,6,15.8
-Social Media Account Compromise,6,15.8
-Phishing,5,13.2
-Financial/online banking fraud,4,10.5
-Identity Theft,3,7.9
-Malware Infection,3,7.9
-Password/credential theft,2,5.3
-DDoS/DoS,2,5.3
-Online Shopping Scam,2,5.3
-Social Engineering Attack,1,2.6
-Unauthorized Access,1,2.6
-Other (specified),1,2.6
-Lost or Stolen Device,1,2.6
-Ransomware Attack,1,2.6
+Account Hijacking,12,16.9
+Phishing,10,14.1
+Financial/online banking fraud,8,11.3
+Social Media Account Compromise,7,9.9
+Identity Theft,6,8.5
+Social Engineering Attack,4,5.6
+Unauthorized Access,3,4.2
+Password/credential theft,3,4.2
+Malware Infection,3,4.2
+Online Shopping Scam,3,4.2
+DDoS/DoS,2,2.8
+Other (specified),2,2.8
+Lost or Stolen Device,2,2.8
+Ransomware Attack,2,2.8
+Impersonation,2,2.8
+Email Account Compromise,1,1.4
+Mobile Device Compromise,1,1.4

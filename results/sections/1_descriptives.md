@@ -1,22 +1,23 @@
 ## Objectives 1-2: state of incidents and people's experience by sector
 
-- Respondents: **66**; experienced a cyber-attack or online fraud: **38 (57.6%, 95% CI 45.6-68.8%)**. Questions after Q9 were answered by victims only (n = 38).
-- Gender: 47 male (71.2%), 19 female. Zone: 47 of 66 (71.2%) live in the South West (sample is not nationally representative).
-- Victimisation by sector: Education 17/28 (60.7%); Information Technology 11/23 (47.8%); Other sectors 10/15 (66.7%)
-- Most common incident types (n = 38): Account Hijacking 6 (15.8%); Social Media Account Compromise 6 (15.8%); Phishing 5 (13.2%); Financial/online banking fraud 4 (10.5%); Identity Theft 3 (7.9%)
-- Grouped: Account takeover 15 (39.5%); Financial fraud / scams 9 (23.7%); Malware / ransomware / DDoS 7 (18.4%); Phishing / social engineering 6 (15.8%); Other 1 (2.6%)
-- Incident year: 2020: 1, 2022: 7, 2023: 7, 2024: 3, 2025: 6, 2026: 14
-- Platforms affected (multi-select, % of victims): Social Media Platform 17 (44.7%); Mobile Application 12 (31.6%); Financial/Payment System 5 (13.2%); Website/Web Application 5 (13.2%); Computer/Laptop 5 (13.2%)
-- Impact: sensitive data compromised in 18/38 (47.4%); normal operations disrupted in 27/38 (71.1%); loss band: N0 - 500,000 34; N500,000 - 2,000,000 2; N10,000,000 - 50,000,000 1; N2,000,000 - 10,000,000 1
-- Ever reported a cyber incident: **16/38 (42.1%, 95% CI 27.9-57.8%)**; not reported: 22 (57.9%).
-- Where reported (Q20, cleaned): Not reported 18; Bank 6; Police cybercrime unit 6; Platform / service provider 3; Other 2; NCC-CSIRT 2; ngCERT 1
-- Reasons for not reporting (multi-select, among the 22 who never reported): Lack of awareness of reporting channels 8 (36.4%); Incident was not serious enough 4 (18.2%); Other (please specify) 3 (13.6%); Reporting was not mandatory 2 (9.1%); Belief that no action would be taken 2 (9.1%); Lack of evidence or information about the incident 2 (9.1%)
-- Awareness of reporting channels: Fairly Aware 18 (47.4%); Aware 12 (31.6%); Not Aware 8 (21.1%). (The 77.84% 'did not know where to report' figure is from Ahmad et al. 2020, not this survey.)
-- Attack group by sector (n = 37): Education: Account takeover 35%, Financial fraud 29%, Phishing 18%, Malware 18%; Information Technology: Account takeover 46%, Financial fraud 9%, Phishing 9%, Malware 36%; Other sectors: Account takeover 44%, Financial fraud 33%, Phishing 22%, Malware 0%. Association: permutation chi-square p = 0.480, Cramer's V = 0.28 (95% CI 0.23-0.54).
-- Reliability of the 7 feature-rating items: Cronbach's alpha = 0.909 (n = 38).
-- Feature ratings (1-5, mean): Website/mobile app experience 3.55; Email/SMS notifications 3.53; Easy reporting interface 3.53; Incident tracking 3.5; Real-time alerts 3.5; AI-based incident classification 2.95; Anonymous reporting 2.82
-- Encourager (multi-select): Feedback on the outcome 24 (63.2%); Assurance of confidentiality 21 (55.3%); A simple reporting process 16 (42.1%)
-- Language (multi-select): English 35 (92.1%); Yoruba 2 (5.3%); Hausa 2 (5.3%); Pidgin 1 (2.6%)
-- Mode (multi-select): Evidence-based(Screenshot, Log files, Document) 21 (55.3%); Text-based 18 (47.4%); Voice-based 13 (34.2%); Video-based 3 (7.9%)
-- Channel (multi-select): Email 23 (60.5%); WhatsApp 16 (42.1%); Phone Call 15 (39.5%); In-person 8 (21.1%); SMS 4 (10.5%)
-- Association tests (permutation chi-square, 10000 shuffles; Holm-adjusted across the 5 tests): victim x sector_group: p = 0.455 (Holm 1.000), V = 0.15; victim x gender: p = 0.012 (Holm 0.059), V = 0.33; victim x occupation_group: p = 0.661 (Holm 1.000), V = 0.20; ever_reported x sector_group: p = 0.276 (Holm 1.000), V = 0.28; attack_group x sector_group: p = 0.480 (Holm 1.000), V = 0.28
+- Respondents: **157**; experienced a cyber-attack or online fraud: **71 (45.2%, 95% CI 37.6-53.0%)**. Questions after Q9 were answered by victims only (n = 71).
+- Gender: 117 male (74.5%), 40 female. Zone: 124 of 157 (79.0%) live in the South West (sample is not nationally representative).
+- Victimisation by sector: Education 30/66 (45.5%); Information Technology 24/61 (39.3%); Other sectors 17/30 (56.7%)
+- Most common incident types (n = 71): Account Hijacking 12 (16.9%); Phishing 10 (14.1%); Financial/online banking fraud 8 (11.3%); Social Media Account Compromise 7 (9.9%); Identity Theft 6 (8.5%)
+- Grouped: Account takeover 27 (38.0%); Financial fraud / scams 18 (25.4%); Phishing / social engineering 16 (22.5%); Malware / ransomware / DDoS 8 (11.3%); Other 2 (2.8%)
+- Incident year: 2017: 1, 2020: 3, 2021: 2, 2022: 7, 2023: 10, 2024: 6, 2025: 17, 2026: 25
+- Platforms affected (multi-select, % of victims): Social Media Platform 30 (42.3%); Mobile Application 18 (25.4%); Financial/Payment System 11 (15.5%); Website/Web Application 11 (15.5%); Mobile Device 10 (14.1%)
+- Impact: sensitive data compromised in 34/71 (47.9%); normal operations disrupted in 47/71 (66.2%); loss band: N0 - 500,000 64; N500,000 - 2,000,000 5; N10,000,000 - 50,000,000 1; N2,000,000 - 10,000,000 1
+- Ever reported a cyber incident: **23/71 (32.4%, 95% CI 22.7-43.9%)**; not reported: 48 (67.6%).
+- Where reported (Q20, cleaned): Not reported 35; Police cybercrime unit 12; Bank 6; NCC-CSIRT 5; Platform / service provider 5; Other 3; Family or friends 3; ngCERT 2
+- Reasons for not reporting (multi-select, among the 48 who never reported): Lack of awareness of reporting channels 18 (37.5%); Incident was not serious enough 12 (25.0%); Other (please specify) 4 (8.3%); Did not know how to report the incident 4 (8.3%); Reporting was not mandatory 3 (6.2%); Belief that no action would be taken 3 (6.2%)
+- Awareness of reporting channels: Fairly Aware 26 (36.6%); Aware 24 (33.8%); Not Aware 21 (29.6%). (The 77.84% 'did not know where to report' figure is from Ahmad et al. 2020, not this survey.)
+- Attack group by sector (n = 69): Education: Account takeover 37%, Financial fraud 33%, Phishing 20%, Malware 10%; Information Technology: Account takeover 35%, Financial fraud 22%, Phishing 22%, Malware 22%; Other sectors: Account takeover 50%, Financial fraud 19%, Phishing 31%, Malware 0%. Association: permutation chi-square p = 0.410, Cramer's V = 0.21 (95% CI 0.16-0.42).
+- Reliability of the 7 feature-rating items: Cronbach's alpha = 0.940 (n = 71).
+- Feature ratings (1-5, mean): Easy reporting interface 3.61; Incident tracking 3.61; Real-time alerts 3.61; Email/SMS notifications 3.56; Website/mobile app experience 3.54; AI-based incident classification 3.15; Anonymous reporting 3.13
+- Encourager (multi-select): Assurance of confidentiality 40 (56.3%); Feedback on the outcome 38 (53.5%); A simple reporting process 29 (40.8%)
+- Language (multi-select): English 67 (94.4%); Yoruba 6 (8.5%); Hausa 4 (5.6%); Pidgin 3 (4.2%)
+- Mode (multi-select): Text-based 41 (57.7%); Evidence-based(Screenshot, Log files, Document) 38 (53.5%); Voice-based 23 (32.4%); Video-based 7 (9.9%)
+- Channel (multi-select): WhatsApp 41 (57.7%); Email 37 (52.1%); Phone Call 27 (38.0%); In-person 14 (19.7%); SMS 10 (14.1%)
+- Association tests (permutation chi-square, 10000 shuffles; Holm-adjusted across the 5 tests): victim x sector_group: p = 0.298 (Holm 0.893), V = 0.12; victim x gender: p = 0.076 (Holm 0.303), V = 0.15; victim x occupation_group: p = 0.019 (Holm 0.096), V = 0.27; ever_reported x sector_group: p = 0.381 (Holm 0.893), V = 0.18; attack_group x sector_group: p = 0.410 (Holm 0.893), V = 0.21
+- Fieldwork waves (wave 2 from 2026-10): Wave 1: n = 66, victims 38 (57.6%), ever reported 16/38 (42.1%); Wave 2: n = 91, victims 33 (36.3%), ever reported 7/33 (21.2%). Wave differences (permutation chi-square, Holm-adjusted across 7 tests): victim p = 0.011 (Holm 0.065), V = 0.21; gender p = 0.453 (Holm 0.906), V = 0.06; sector_group p = 0.562 (Holm 0.906), V = 0.09; zone_group p = 0.052 (Holm 0.259), V = 0.16; occupation_group p = 0.000 (Holm 0.001), V = 0.60; ever_reported p = 0.076 (Holm 0.302), V = 0.22; attack_group p = 0.140 (Holm 0.421), V = 0.28

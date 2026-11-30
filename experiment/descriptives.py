@@ -185,8 +185,37 @@ def run(df: pd.DataFrame):
     md.append("- Association tests (permutation chi-square, %d shuffles; Holm-adjusted across the %d tests): " % (C.N_PERM_CHI2, len(tt)) + "; ".join(
         f"{x.test}: p = {x.p_perm:.3f} (Holm {x.p_holm:.3f}), V = {x.cramers_v:.2f}" for x in tt.itertuples()))
 
+    md += wave_comparison(df, rng)
+
     figures(vic, at, ct_pct, ct, rs, rat, pl)
     return "\n".join(md) + "\n"
+
+
+def wave_comparison(df, rng):
+    wave = np.where(df.submission_month < C.WAVE2_START, "Wave 1", "Wave 2")
+    df = df.assign(wave=wave)
+    vic = df[df.victim == 1]
+    typed = vic[vic.attack_group.isin(C.ATTACK_GROUPS)]
+    checks = [("victim", df.wave, df.victim), ("gender", df.wave, df.gender),
+              ("sector_group", df.wave, df.sector_group), ("zone_group", df.wave, df.zone_group),
+              ("occupation_group", df.wave, df.occupation_group),
+              ("ever_reported", vic.wave, vic.ever_reported), ("attack_group", typed.wave, typed.attack_group)]
+    rows = []
+    for name, a, b in checks:
+        t = assoc_test(a, b, rng)
+        rows.append({"variable": name, "n_wave1": int((a == "Wave 1").sum()), "n_wave2": int((a == "Wave 2").sum()),
+                     "p_perm": t["p_perm"], "cramers_v": t["cramers_v"]})
+    w = pd.DataFrame(rows)
+    w["p_holm"] = holm(w.p_perm)
+    w.round(4).to_csv(C.TABLES / "D22_wave_comparison.csv", index=False)
+    rates = []
+    for lab in ["Wave 1", "Wave 2"]:
+        d, v = df[df.wave == lab], vic[vic.wave == lab]
+        rates.append(f"{lab}: n = {len(d)}, victims {int(d.victim.sum())} ({pct(d.victim.sum(), len(d)):.1f}%), "
+                     f"ever reported {int(v.ever_reported.sum())}/{len(v)} ({pct(v.ever_reported.sum(), len(v)):.1f}%)")
+    return ["- Fieldwork waves (wave 2 from %s): " % C.WAVE2_START + "; ".join(rates) + ". Wave differences "
+            "(permutation chi-square, Holm-adjusted across %d tests): " % len(w) + "; ".join(
+                f"{x.variable} p = {x.p_perm:.3f} (Holm {x.p_holm:.3f}), V = {x.cramers_v:.2f}" for x in w.itertuples())]
 
 
 def figures(vic, at, ct_pct, ct, rs, rat, pl):

@@ -1,6 +1,6 @@
 # Cyber incidence in Nigeria
 
-Analysis code for the study *Intelligent Analysis of Cyberattack Incidence Reporting in Nigeria*. It uses an online survey of 66 respondents, 38 of whom had experienced a cyber-attack or online fraud.
+Analysis code for the study *Intelligent Analysis of Cyberattack Incidence Reporting in Nigeria*. It uses an online survey of 157 respondents, 71 of whom had experienced a cyber-attack or online fraud. Responses were collected in two waves, July to August 2026 (66) and October to November 2026 (91).
 
 ## What it covers
 
@@ -33,7 +33,9 @@ Open `notebooks/kaggle_run.ipynb` in Kaggle, switch Internet on and run all cell
 
 ## Data
 
-`data/survey_deidentified.csv` contains no names, emails, phone numbers, states or free-text answers. `experiment/prepare.py` rebuilds it from the raw Google Forms export, which is kept outside the repository in `data/raw/`.
+`data/survey_deidentified.csv` contains no names, emails, phone numbers, states or free-text answers. `experiment/prepare.py` rebuilds it from the raw Google Forms export, which is kept outside the repository in `data/raw/`. The later export has no name, email or phone columns, and `prepare.py` handles both layouts. Three incident types were added to the form for the second wave: email account compromise and mobile device compromise are grouped with account takeover, and impersonation with phishing and social engineering.
+
+The descriptives step also compares the two waves (`results/tables/D22_wave_comparison.csv`).
 
 No synthetic records appear in any reported count. SMOTEN oversampling is applied only inside training folds, as one model variant.
 

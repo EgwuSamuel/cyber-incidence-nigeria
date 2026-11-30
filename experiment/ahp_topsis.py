@@ -146,8 +146,9 @@ def run(df: pd.DataFrame):
     figures(w_ahp, w_ent, w, ft)
 
     top_row = ft.sort_values("FTI", ascending=False).iloc[0]
+    n_other = int(((df.victim == 1) & ~df.attack_group.isin(C.ATTACK_GROUPS)).sum())
     md = ["## Objective 3: hybrid AHP-TOPSIS and Future Threat Index\n",
-          f"- Alternatives: {len(inc)} real incidents (4 attack groups; 1 lost-device case excluded). "
+          f"- Alternatives: {len(inc)} real incidents (4 attack groups; {n_other} lost-device or unclassified case(s) excluded). "
           f"Recent period = {C.RECENT_YEARS[0]}-{C.RECENT_YEARS[1]} ({np.isin(years, C.RECENT_YEARS).sum()} incidents), "
           f"earlier = up to {C.RECENT_YEARS[0]-1} ({(~np.isin(years, C.RECENT_YEARS)).sum()}).",
           "- Subjective AHP weights (research team's pairwise judgements, data/ahp_judgements.csv): " + "; ".join(
